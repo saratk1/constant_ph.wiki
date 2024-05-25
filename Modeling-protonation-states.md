@@ -22,10 +22,5 @@ $$ \< A \>_i = \int \pi_i(x) A(x) dx $$
 
 ### Constant-pH simulations
 
-For classical mechanics force fields, a constant $C$ is added to the potential which corrects for the residual between the molecular mechanics potential and the physical process of changing protonation states. It is defined as
-
-$$
-C := k_BT  \ln 10 pK_a + \Delta G_{solv}
-$$
-
-For constant-pH simulations, we need to add a pH dependency to the potential so that the protonation states are sampled relative to their expected ratios at a given solvent pH. 
+We can model multiple $pK_a$ dependent sites using the expanded ensemble approach. The expanded ensemble method uses bias potentials $\tilde{f_i}$ to modify each potential energy function as $u'_i(x) = u_i(x) = \tilde{f_i}$  the following approach to uniformly sample all thermodynamic ensembles. The value of $\tilde{f_i}$ is determined on-the-fly, and, if each of the $N$ states is visited uniformly, the difference in the bias $\Delta \tilde{f_{j}} - \tilde{f_{i}}$ is equal to the difference in free energy $\Delta f_{ij}$.
+The biasing potential for constant-pH simulations is pH dependent, therefore 
