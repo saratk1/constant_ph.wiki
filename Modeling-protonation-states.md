@@ -22,7 +22,9 @@ $$ \< A \>_i = \int \pi_i(x) A(x) dx $$
 
 ### Constant-pH simulations
 
-We can model multiple $pK_a$ dependent sites using the expanded ensemble approach. The expanded ensemble method uses bias potentials $\tilde{f_i}$ to modify each potential energy function as $\tilde{u_i}(x) = u_i(x) - \tilde{f_i}$  the following approach to uniformly sample all thermodynamic ensembles. The value of $\tilde{f_i}$ is determined on-the-fly, and, if each of the $N$ states is visited uniformly, the difference in the bias $\Delta \tilde{f_{j}} - \tilde{f_{i}}$ is equal to the difference in free energy $\Delta f_{ij}$.
+We can model multiple $pK_a$ dependent sites using the expanded ensemble approach. The expanded ensemble method uses bias potentials $\tilde{f_i}$ to modify each potential energy function (for protonation state $i$) as $\tilde{u_i}(x) = u_i(x) - \tilde{f_i}$ to ensure uniform sampling of all protonation states. 
+
+The value of $\tilde{f_i}$ is determined on-the-fly, and, if each of the $N$ states is visited uniformly, the difference in the bias $\Delta \tilde{f_{j}} - \tilde{f_{i}}$ is equal to the difference in free energy $\Delta f_{ij}$.
 The biasing potential for constant-pH simulations is pH dependent and can be written as $f_i(pH) = \ln 10 (n_i * pH - \sum_{j\in P_{0,i}} p K_{a}^{j}$ (see equation 6.31 in ref.2 for details).
 
 Using classical mechanics force field, an additional correction term ($g_i$) corrects for the error in the description of the protonation state change. 
