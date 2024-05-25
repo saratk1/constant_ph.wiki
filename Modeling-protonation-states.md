@@ -34,6 +34,7 @@ Using classical mechanics force field, an additional correction term ($g_i$) cor
 1. While a neural network can learn this correction term from specific QM training data, it seems appropriate to train the potential on bulk phase calibration simulations for the correction terms (in line with what we did in the past with tautomer ratios).   
 2. Is expanded ensemble (with SAMS) and NCMC the correct approach? Is grand canonical non-equilibrium Monte Carlo better suited?
 3. Which neural network has the functional form suitable to model charged systems (and which training set to use)?
+4. What is the best way to ensure a net neutral system?
 
 ### Infrastructure
 
