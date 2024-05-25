@@ -22,5 +22,5 @@ $$ \< A \>_i = \int \pi_i(x) A(x) dx $$
 
 ### Constant-pH simulations
 
-We can model multiple $pK_a$ dependent sites using the expanded ensemble approach. The expanded ensemble method uses bias potentials $\tilde{f_i}$ to modify each potential energy function as $u'_i(x) = u_i(x) = \tilde{f_i}$  the following approach to uniformly sample all thermodynamic ensembles. The value of $\tilde{f_i}$ is determined on-the-fly, and, if each of the $N$ states is visited uniformly, the difference in the bias $\Delta \tilde{f_{j}} - \tilde{f_{i}}$ is equal to the difference in free energy $\Delta f_{ij}$.
+We can model multiple $pK_a$ dependent sites using the expanded ensemble approach. The expanded ensemble method uses bias potentials $\tilde{f_i}$ to modify each potential energy function as $\tilde{u_i}(x) = u_i(x) - \tilde{f_i}$  the following approach to uniformly sample all thermodynamic ensembles. The value of $\tilde{f_i}$ is determined on-the-fly, and, if each of the $N$ states is visited uniformly, the difference in the bias $\Delta \tilde{f_{j}} - \tilde{f_{i}}$ is equal to the difference in free energy $\Delta f_{ij}$.
 The biasing potential for constant-pH simulations is pH dependent, therefore 
