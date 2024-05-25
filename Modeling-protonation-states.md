@@ -28,5 +28,5 @@ The biasing potential for constant-pH simulations is pH dependent, therefore
 
 
 #### References
-Zhang, Si, David F. Hahn, Michael R. Shirts, and Vincent A. Voelz. 2021. “Expanded Ensemble Methods Can Be Used to Accurately Predict Protein-Ligand Relative Binding Free Energies.” Journal of Chemical Theory and Computation 17 (10): 6536–47.
-Rustenburg, Ariën S. 2019. “QUANTIFYING PROTONATION STATE EFFECTS IN PROTEIN-LIGAND INTERACTION”
+- Zhang, Si, David F. Hahn, Michael R. Shirts, and Vincent A. Voelz. 2021. “Expanded Ensemble Methods Can Be Used to Accurately Predict Protein-Ligand Relative Binding Free Energies.” Journal of Chemical Theory and Computation 17 (10): 6536–47.
+- Rustenburg, Ariën S. 2019. “QUANTIFYING PROTONATION STATE EFFECTS IN PROTEIN-LIGAND INTERACTION”
