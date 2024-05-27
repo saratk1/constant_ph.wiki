@@ -15,7 +15,7 @@ $$q(x, \theta) \propto e^{-U(x; \theta)}$$
 as the unnormalized probability density with $x$ denotes all dynamical variables in the system (which may include atomic positions, atomic velocities, and box vectors), while $\theta$ denotes the thermodynamic parameters that define the equilibrium probability density (which may include temperature, potential energy function, pressure, chemical potentials for different components, external fields, and so on).
 
 
-We are interested in properties that depend on equilibrium probability densities of interest, $\pi(x;\psi) =  
+We are interested in properties that depend on equilibrium probability densities of interest, $\pi(x;\theta)$.  
 
 ### Constant-pH simulations
 
