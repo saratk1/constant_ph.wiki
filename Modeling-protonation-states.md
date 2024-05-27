@@ -1,24 +1,21 @@
-### Boltzmann distributionsn and free energies
+### Boltzmann distribution and free energies
 
 The free energy difference $\Delta G_{A,B}$ between two states $A$ and $B$ of a molecular system is defined by the ratio of the partition functions $\mathcal{Z}$:
 
 $$ \Delta G_{A,B} = -k_{B}*T ln \frac{\mathcal{Z}_B}{\mathcal{Z}_A} $$
 
-The partition function is the normalizing constant of the Boltzmann distribution, which is defined as 
+The partition function is the normalizing constant of the Boltzmann distribution. The Boltzmann distribution is written as  
 
-$$ \mathcal{Z}_i = \int e^{-\beta U_i(x)} dx $$
+$$ \pi(x;\theta) = Z(\theta)^{-1} q(x; \theta)$$
 
-$\mathcal{Z}$ describes, when not normalized, the weights of a given configuration $i$ of the system
+with 
 
-$$ w_i(x) = e^{-\beta U_i(x)} $$
+$$q(x, \theta) \propto e^{-U(x; \theta)}$$
 
-which can be transformed into a probability by dividing by the partition function
+as the unnormalized probability density with $x$ denotes all dynamical variables in the system (which may include atomic positions, atomic velocities, and box vectors), while $\theta$ denotes the thermodynamic parameters that define the equilibrium probability density (which may include temperature, potential energy function, pressure, chemical potentials for different components, external fields, and so on).
 
-$$ \pi_i(x) = \mathcal{Z}_i^{-1} w_i(x) $$
 
-and for any equilibrium average ( $ \< A \> $ ) for state $i$ we can solve the following integral:
-
-$$ \< A \>_i = \int \pi_i(x) A(x) dx $$ 
+We are interested in properties that depend on equilibrium probability densities of interest, $\pi(x;\psi) =  
 
 ### Constant-pH simulations
 
