@@ -10,10 +10,11 @@ $$ \pi(x;\theta) = Z(\theta)^{-1} q(x; \theta)$$
 
 with 
 
-$$q(x, \theta) \propto e^{-U(x; \theta)}$$
+$$q(x, \theta) \propto e^{-u(x; \theta)}$$
 
 as the unnormalized probability density with $x$ denotes all dynamical variables in the system (which may include atomic positions, atomic velocities, and box vectors), while $\theta$ denotes the thermodynamic parameters that define the equilibrium probability density (which may include temperature, potential energy function, pressure, chemical potentials for different components, external fields, and so on).
 
+$u(x)$ is the reduced potential, and has a general form that allows it to be constructed in a modular manner depending on which thermodynamic parameters are relevant. For our purpose, the thermodynamic properties that we want to change are protonation and tautomeric state. 
 
 We are interested in properties that depend on equilibrium probability densities of interest, $\pi(x;\theta)$.  
 
