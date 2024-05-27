@@ -14,22 +14,26 @@ $$q(x, \theta) \propto e^{-u(x; \theta)}$$
 
 as the unnormalized probability density with $x$ denotes all dynamical variables in the system (which may include atomic positions, atomic velocities, and box vectors), and $\theta$ denotes the thermodynamic parameters that define the equilibrium probability density (which may include temperature, potential energy function, pressure, chemical potentials for different components, external fields, and so on).
 
-$u(x)$ is the reduced potential. Its general form allows it to be constructed modularly depending on which thermodynamic parameters are relevant. For our purpose, the thermodynamic properties that we want to change are protonation and the tautomeric state. 
+$u(x)$ is the reduced potential. Its general form allows it to be constructed modularly depending on the relevant thermodynamic parameters. For our purpose, the thermodynamic properties we want to change are protonation and the tautomeric state. 
 
 We are interested in properties that depend on equilibrium probability densities of interest, $\pi(x;\theta)$, and the thermodynamic variables are protonation $s_{p}$ and tautomeric state $s_{t}$, pressure, reference free energy $g_{p}$ and $g_{t}$, which we can write as   $\pi(x|s_{p}, s_{t}, g_{t}, pH)$.
+
+
 
 ### Constant-pH simulations
 
 We can model multiple $pK_a$ dependent sites using the expanded ensemble approach. The expanded ensemble method uses bias potentials $\tilde{f_i}$ to modify each potential energy function (for protonation state $i$) as $\tilde{u_i}(x) = u_i(x) - \tilde{f_i}$ to ensure uniform sampling of all protonation states. 
 
 The value of $\tilde{f_i}$ is determined on-the-fly, and, if each of the $N$ states is visited uniformly, the difference in the bias $\Delta \tilde{f_{j}} - \tilde{f_{i}}$ is equal to the difference in free energy $\Delta f_{ij}$.
-The biasing potential for constant-pH simulations is pH dependent and can be written as $f_i(pH) = \ln 10 (n_i * pH - \sum_{j\in P_{0,i}} p K_{a}^{j}$ (see equation 6.31 in ref.2 for details).
 
-Using classical mechanics force field, an additional correction term ($g_i$) corrects for the error in the description of the protonation state change. 
+#### NCMC
+
+
+
 
 ### Questions to consider
 
-1. While a neural network can learn this correction term from specific QM training data, it seems appropriate to train the potential on bulk phase calibration simulations for the correction terms (in line with what we did in the past with tautomer ratios).   
+1. While a neural network can learn this correction term from specific QM training data, it seems appropriate to train the potential on bulk phase calibration simulations to ensure that it can represent  (in line with what we did in the past with tautomer ratios).   
 2. Is expanded ensemble (with SAMS) and NCMC the correct approach? Is grand canonical non-equilibrium Monte Carlo better suited?
 3. Which neural network has the functional form suitable to model charged systems (and which training set to use)?
 4. What is the best way to ensure a net neutral system?
