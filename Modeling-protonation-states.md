@@ -12,7 +12,7 @@ with
 
 $$q(x, \theta) \propto e^{-u(x; \theta)}$$
 
-as the unnormalized probability density with $x$ denotes all dynamical variables in the system (which may include atomic positions, atomic velocities, and box vectors), and $\theta$ denotes the thermodynamic parameters that define the equilibrium probability density (which may include temperature, potential energy function, pressure, chemical potentials for different components, external fields, and so on).
+as the unnormalized probability density with $x$ denotes all dynamical variables in the system (which may include atomic positions, atomic velocities, and box vectors), and $\theta$ denotes the thermodynamic parameters that define the equilibrium probability density (which may include temperature, potential energy function, pressure, chemical potentials for different components,).
 
 $u(x)$ is the reduced potential. Its general form allows it to be constructed modularly depending on the relevant thermodynamic parameters. For our purpose, the thermodynamic properties we want to change are protonation and the tautomeric state. 
 
