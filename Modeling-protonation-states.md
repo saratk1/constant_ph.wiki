@@ -12,11 +12,11 @@ with
 
 $$q(x, \theta) \propto e^{-u(x; \theta)}$$
 
-as the unnormalized probability density with $x$ denotes all dynamical variables in the system (which may include atomic positions, atomic velocities, and box vectors), while $\theta$ denotes the thermodynamic parameters that define the equilibrium probability density (which may include temperature, potential energy function, pressure, chemical potentials for different components, external fields, and so on).
+as the unnormalized probability density with $x$ denotes all dynamical variables in the system (which may include atomic positions, atomic velocities, and box vectors), and $\theta$ denotes the thermodynamic parameters that define the equilibrium probability density (which may include temperature, potential energy function, pressure, chemical potentials for different components, external fields, and so on).
 
-$u(x)$ is the reduced potential, and has a general form that allows it to be constructed in a modular manner depending on which thermodynamic parameters are relevant. For our purpose, the thermodynamic properties that we want to change are protonation and tautomeric state. 
+$u(x)$ is the reduced potential. Its general form allows it to be constructed modularly depending on which thermodynamic parameters are relevant. For our purpose, the thermodynamic properties that we want to change are protonation and the tautomeric state. 
 
-We are interested in properties that depend on equilibrium probability densities of interest, $\pi(x;\theta)$.  
+We are interested in properties that depend on equilibrium probability densities of interest, $\pi(x;\theta)$, and the thermodynamic variables are protonation $s_{p}$ and tautomeric state $s_{t}$, pressure, reference free energy $g_{p}$ and $g_{t}$, which we can write as   $\pi(x|s_{p}, s_{t}, g_{t}, pH)$.
 
 ### Constant-pH simulations
 
